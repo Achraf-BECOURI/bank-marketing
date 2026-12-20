@@ -1,0 +1,229 @@
+{
+  "environment": {
+    "python": "3.12.4",
+    "cpu_count": 8,
+    "has_gpu": false,
+    "gpu_name": null,
+    "packages": {
+      "numpy": "2.2.1",
+      "pandas": "2.2.3",
+      "scipy": "1.18.1",
+      "sklearn": "1.6.1",
+      "lightgbm": "4.7.0",
+      "xgboost": "3.4.1",
+      "catboost": "1.2.10",
+      "optuna": "5.1.0",
+      "torch": null
+    }
+  },
+  "train_shape": [
+    50000,
+    13
+  ],
+  "test_shape": [
+    20000,
+    12
+  ],
+  "target_positive_count": 5808,
+  "target_positive_rate": 0.11616,
+  "train_nulls": 0,
+  "test_nulls": 0,
+  "categoricals": {
+    "job": {
+      "train_nunique": 12,
+      "test_nunique": 12,
+      "unseen_in_test": [],
+      "train_unknown_rate": 0.00716,
+      "test_unknown_rate": 0.00695
+    },
+    "marital": {
+      "train_nunique": 3,
+      "test_nunique": 3,
+      "unseen_in_test": [],
+      "train_unknown_rate": 0.0,
+      "test_unknown_rate": 0.0
+    },
+    "education": {
+      "train_nunique": 4,
+      "test_nunique": 4,
+      "unseen_in_test": [],
+      "train_unknown_rate": 0.04138,
+      "test_unknown_rate": 0.04225
+    },
+    "default": {
+      "train_nunique": 2,
+      "test_nunique": 2,
+      "unseen_in_test": [],
+      "train_unknown_rate": 0.0,
+      "test_unknown_rate": 0.0
+    },
+    "housing": {
+      "train_nunique": 2,
+      "test_nunique": 2,
+      "unseen_in_test": [],
+      "train_unknown_rate": 0.0,
+      "test_unknown_rate": 0.0
+    },
+    "loan": {
+      "train_nunique": 2,
+      "test_nunique": 2,
+      "unseen_in_test": [],
+      "train_unknown_rate": 0.0,
+      "test_unknown_rate": 0.0
+    },
+    "poutcome": {
+      "train_nunique": 4,
+      "test_nunique": 4,
+      "unseen_in_test": [],
+      "train_unknown_rate": 0.81704,
+      "test_unknown_rate": 0.8195
+    }
+  },
+  "duplicates": {
+    "train_rows_in_dup_groups": 4261,
+    "train_extra_dup_rows": 2512,
+    "dup_groups": 1749,
+    "conflicting_groups": 297,
+    "conflicting_group_rate": 0.16981132075471697,
+    "conflicting_rows": 861,
+    "test_exact_matches_in_train": 1772,
+    "test_exact_match_rate": 0.0886
+  },
+  "pdays_eq_prev_zero": {
+    "train": 1.0,
+    "test": 1.0
+  },
+  "age_boundary_rates": {
+    "23": {
+      "count": 242,
+      "rate": 0.2314
+    },
+    "24": {
+      "count": 332,
+      "rate": 0.23193
+    },
+    "25": {
+      "count": 591,
+      "rate": 0.25042
+    },
+    "26": {
+      "count": 866,
+      "rate": 0.18822
+    },
+    "27": {
+      "count": 941,
+      "rate": 0.17109
+    },
+    "28": {
+      "count": 1166,
+      "rate": 0.14666
+    },
+    "57": {
+      "count": 899,
+      "rate": 0.10011
+    },
+    "58": {
+      "count": 787,
+      "rate": 0.09149
+    },
+    "59": {
+      "count": 855,
+      "rate": 0.10292
+    },
+    "60": {
+      "count": 688,
+      "rate": 0.1657
+    },
+    "61": {
+      "count": 160,
+      "rate": 0.375
+    },
+    "62": {
+      "count": 92,
+      "rate": 0.33696
+    },
+    "63": {
+      "count": 92,
+      "rate": 0.38043
+    },
+    "64": {
+      "count": 76,
+      "rate": 0.44737
+    }
+  },
+  "adversarial_validation": {
+    "adv_oof_roc_auc": 0.4938735235,
+    "top_importances": [
+      {
+        "feature": "balance",
+        "gain": 64.67154593467713
+      },
+      {
+        "feature": "age",
+        "gain": 54.900442171096806
+      },
+      {
+        "feature": "pdays",
+        "gain": 49.29216995239258
+      },
+      {
+        "feature": "previous",
+        "gain": 19.305051708221434
+      },
+      {
+        "feature": "job",
+        "gain": 17.8183801651001
+      },
+      {
+        "feature": "marital",
+        "gain": 8.130572032928466
+      },
+      {
+        "feature": "education",
+        "gain": 4.255717945098877
+      },
+      {
+        "feature": "poutcome",
+        "gain": 4.091298007965088
+      },
+      {
+        "feature": "housing",
+        "gain": 2.944205951690674
+      },
+      {
+        "feature": "loan",
+        "gain": 1.1261799812316895
+      },
+      {
+        "feature": "default",
+        "gain": 0.0
+      }
+    ]
+  },
+  "baseline_summary": {
+    "log_loss": 0.3136694622189369,
+    "roc_auc": 0.7261474858238182,
+    "pr_auc": 0.34667750143999876,
+    "f1_at_05": 0.2339016485839087,
+    "oof_f1_global": 0.3853792873237086,
+    "nested_oof_f1": 0.3822061607296507,
+    "nested_f1_std": 0.015516133742451765,
+    "nested_thresh_mean": 0.19299999999999998,
+    "nested_thresh_std": 0.012549900398011134,
+    "bootstrap_thresh": 0.181,
+    "bootstrap_f1_mean": 0.38520349671307885,
+    "precision_nested": 0.3820089439284486,
+    "recall_nested": 0.38240358126721763,
+    "accuracy_nested": 0.8564,
+    "oof_pos_rate": 0.11628,
+    "test_pos_rate": 0.12175
+  },
+  "baseline_submission": {
+    "path": "C:\\Users\\test\\Desktop\\code_league\\outputs\\submission.csv",
+    "threshold": 0.181,
+    "n_rows": 20000,
+    "n_neg": 17565,
+    "n_pos": 2435,
+    "test_pos_rate": 0.12175
+  }
+}

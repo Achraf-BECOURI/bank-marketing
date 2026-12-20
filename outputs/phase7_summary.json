@@ -1,0 +1,35 @@
+{
+  "submission": {
+    "path": "C:\\Users\\test\\Desktop\\code_league\\outputs\\submission.csv",
+    "header": "id,y",
+    "n_lines": 20001,
+    "n_rows": 20000,
+    "n_zero": 17720,
+    "n_one": 2280,
+    "pos_rate": 0.114,
+    "threshold": 0.1968,
+    "first_5": [
+      "50000,1",
+      "50001,0",
+      "50002,0",
+      "50003,0",
+      "50004,1"
+    ],
+    "last_5": [
+      "69995,0",
+      "69996,0",
+      "69997,0",
+      "69998,0",
+      "69999,1"
+    ]
+  },
+  "plots": [
+    "C:\\Users\\test\\Desktop\\code_league\\outputs\\model_comparison.png",
+    "C:\\Users\\test\\Desktop\\code_league\\outputs\\threshold_analysis.png",
+    "C:\\Users\\test\\Desktop\\code_league\\outputs\\pr_curve.png",
+    "C:\\Users\\test\\Desktop\\code_league\\outputs\\confusion_matrix.png",
+    "C:\\Users\\test\\Desktop\\code_league\\outputs\\feature_importance.png",
+    "C:\\Users\\test\\Desktop\\code_league\\outputs\\oof_correlation_heatmap.png"
+  ],
+  "validation_results_rows": 61
+}

@@ -1,0 +1,121 @@
+{
+  "baseline_log_loss": 0.313669,
+  "baseline_pr_auc": 0.346678,
+  "baseline_nested_f1": 0.382206,
+  "kept_groups": [
+    "G3_demographics",
+    "G5_group_aggs"
+  ],
+  "dropped_groups": [
+    "G1_recency_waves",
+    "G2_financial",
+    "G4_interactions",
+    "G6a_freq",
+    "G6b_num_as_cat",
+    "G6c_nested_te"
+  ],
+  "best_run_name": "p2_fwd_02_add_G5_group_aggs",
+  "best_metrics": {
+    "log_loss": 0.31334495351461117,
+    "roc_auc": 0.7280133382561296,
+    "pr_auc": 0.34654944179911157,
+    "f1_at_05": 0.23423423423423423,
+    "oof_f1_global": 0.3888697450034459,
+    "nested_oof_f1": 0.38583638583638585,
+    "nested_f1_std": 0.015967538211605715,
+    "nested_thresh_mean": 0.20060000000000003,
+    "nested_thresh_std": 0.008203657720797468,
+    "bootstrap_thresh": 0.196,
+    "bootstrap_f1_mean": 0.3888308012247477,
+    "precision_nested": 0.3909508660303994,
+    "recall_nested": 0.3808539944903581,
+    "accuracy_nested": 0.85916,
+    "oof_pos_rate": 0.11316,
+    "test_pos_rate": 0.1141
+  },
+  "all_groups_log_loss": 0.3153277326846202,
+  "all_groups_nested_f1": 0.3839889100675793,
+  "submission_updated": true,
+  "top_importances": [
+    {
+      "feature": "poutcome",
+      "gain": 17482.60989751816
+    },
+    {
+      "feature": "housing",
+      "gain": 5843.215984487534
+    },
+    {
+      "feature": "age_bin",
+      "gain": 5448.02845761776
+    },
+    {
+      "feature": "pdays",
+      "gain": 5192.27382209301
+    },
+    {
+      "feature": "age",
+      "gain": 2352.8534922599792
+    },
+    {
+      "feature": "balance_per_age",
+      "gain": 2245.128233027458
+    },
+    {
+      "feature": "job",
+      "gain": 1618.4760237216951
+    },
+    {
+      "feature": "loan",
+      "gain": 1180.7295458793642
+    },
+    {
+      "feature": "bal_pctrank_by_job",
+      "gain": 1018.1913168668746
+    },
+    {
+      "feature": "bal_zscore_by_job",
+      "gain": 1017.170756649971
+    },
+    {
+      "feature": "marital",
+      "gain": 966.723533821106
+    },
+    {
+      "feature": "bal_diff_med_by_marital",
+      "gain": 895.5538190603256
+    },
+    {
+      "feature": "bal_zscore_by_education",
+      "gain": 866.2674004554748
+    },
+    {
+      "feature": "bal_diff_med_by_job",
+      "gain": 857.498024225235
+    },
+    {
+      "feature": "bal_zscore_by_marital",
+      "gain": 820.245346736908
+    },
+    {
+      "feature": "bal_diff_med_by_education",
+      "gain": 791.8021980047226
+    },
+    {
+      "feature": "bal_pctrank_by_education",
+      "gain": 772.7657049655913
+    },
+    {
+      "feature": "bal_pctrank_by_marital",
+      "gain": 673.8078337669373
+    },
+    {
+      "feature": "bal_diff_med_by_poutcome",
+      "gain": 600.1557841539384
+    },
+    {
+      "feature": "bal_pctrank_by_poutcome",
+      "gain": 592.1113830804825
+    }
+  ]
+}

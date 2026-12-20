@@ -1,0 +1,26 @@
+# Virtual environments & Python caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Training logs & model artifacts
+catboost_info/
+models/
+*.npy
+*.npz
+*.pkl
+
+# Raw data, archives & competition documents
+data/
+data.zip
+train.csv
+test.csv
+*.pdf
+
+# OS / editor noise
+.DS_Store
+Thumbs.db

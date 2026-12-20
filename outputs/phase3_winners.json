@@ -1,0 +1,84 @@
+{
+  "catboost": {
+    "best_run": "p3_catboost_core_G6b_G1",
+    "groups": [
+      "G3_demographics",
+      "G5_group_aggs",
+      "G6b_num_as_cat",
+      "G1_recency_waves"
+    ],
+    "log_loss": 0.3133212093682202,
+    "pr_auc": 0.3467479776649904,
+    "nested_oof_f1": 0.3875752552133322
+  },
+  "lightgbm": {
+    "best_run": "p3_lgb_reg_core_G1",
+    "groups": [
+      "G3_demographics",
+      "G5_group_aggs",
+      "G1_recency_waves"
+    ],
+    "log_loss": 0.31310644478370186,
+    "pr_auc": 0.34976574208165967,
+    "nested_oof_f1": 0.3882646691635456
+  },
+  "lgb_extratrees": {
+    "best_run": "p3_lgb_extratrees",
+    "groups": [
+      "G3_demographics",
+      "G5_group_aggs",
+      "G1_recency_waves"
+    ],
+    "log_loss": 0.31290953036088687,
+    "pr_auc": 0.3483768366376979,
+    "nested_oof_f1": 0.3885014458241198
+  },
+  "xgboost": {
+    "best_run": "p3_xgb_reg_core_G1",
+    "groups": [
+      "G3_demographics",
+      "G5_group_aggs",
+      "G1_recency_waves"
+    ],
+    "log_loss": 0.3128212977758948,
+    "pr_auc": 0.35048404021158464,
+    "nested_oof_f1": 0.3882373232149017
+  },
+  "histgb": {
+    "best_run": "p3_hgb_core",
+    "groups": [
+      "G3_demographics",
+      "G5_group_aggs"
+    ],
+    "log_loss": 0.3139635186917934,
+    "pr_auc": 0.34454671944241017,
+    "nested_oof_f1": 0.3864619560607346
+  },
+  "spline_lr": {
+    "best_run": "p3_spline_lr",
+    "groups": [
+      "G3_demographics",
+      "G5_group_aggs",
+      "G1_recency_waves",
+      "G6c_nested_te",
+      "G_poutcome_housing"
+    ],
+    "log_loss": 0.31684914877706116,
+    "pr_auc": 0.34019806233544725,
+    "nested_oof_f1": 0.3768247347900988
+  },
+  "rf_et": [
+    {
+      "run": "p3_rf_core",
+      "log_loss": 0.3173860820856113,
+      "pr_auc": 0.33504711052682384,
+      "nested_oof_f1": 0.37825302757021384
+    },
+    {
+      "run": "p3_et_core",
+      "log_loss": 0.3162592179093677,
+      "pr_auc": 0.33849844513520494,
+      "nested_oof_f1": 0.3795480324579007
+    }
+  ]
+}
