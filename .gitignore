@@ -13,6 +13,9 @@ models/
 *.npy
 *.npz
 *.pkl
+*.joblib
+*.cbm
+*.pt
 
 # Raw data, archives & competition documents
 data/

@@ -44,6 +44,7 @@ End-to-end, leak-free tabular ML pipeline predicting binary term-deposit subscri
 
 ```text
 .
+├── main.py                        # Production CLI (`train` & `predict` modes for 6-family ensemble)
 ├── src/
 │   ├── utils.py                   # Seeding, I/O, logging, submission verification
 │   ├── evaluate.py                # Vectorized exact F1 curve, nested CV & multinomial bootstrap
@@ -64,17 +65,32 @@ End-to-end, leak-free tabular ML pipeline predicting binary term-deposit subscri
 └── README.md
 ```
 
-*(Note: raw datasets under `data/` and binary arrays under `models/` are excluded via `.gitignore`.)*
+*(Note: raw datasets under `data/` and saved model artifacts under `models/` — including `models/saved_ensemble/` — are excluded via `.gitignore`.)*
 
 ---
 
-## Exact Reproduction Commands
+## Quick Start (`main.py` Train & Predict CLI)
 
-Place `train.csv` and `test.csv` inside `data/`, then run:
+Place `train.csv` and `test.csv` inside `data/` and install dependencies:
 
 ```bash
 pip install -r requirements.txt
 
+# 1. Train the winning 6-model ensemble (5 seeds on 100% of data/train.csv),
+#    save fitted models + preprocessors to models/saved_ensemble/, and write outputs/submission.csv:
+python main.py train
+
+# 2. Generate predictions from saved artifacts without retraining (locked threshold t_final = 0.1968):
+python main.py predict --input data/test.csv --output outputs/submission.csv
+```
+
+---
+
+## Full Research Pipeline Reproduction (Phases 1–7)
+
+To reproduce every ablation, hyperparameter search, nested CV check, and diagnostic plot from scratch:
+
+```bash
 # Phase 1: Data audit, adversarial validation, fold locking & raw baseline
 python -u src/phase1_audit_baseline.py
 
